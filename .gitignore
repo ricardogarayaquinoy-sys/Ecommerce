@@ -1,0 +1,45 @@
+# ==========================================
+# Archivo .gitignore Raíz para Isotec Completo
+# ==========================================
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs y Editores de Código
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.factorypath
+.settings/
+.apt_generated
+.springBeans
+.sts4-cache
+*.sublime-workspace
+.history/
+
+# ------------------------------------------
+# Frontend: Angular & Node
+# ------------------------------------------
+**/node_modules/
+/storetech-frontend/dist/
+/storetech-frontend/tmp/
+/storetech-frontend/out-tsc/
+/storetech-frontend/bazel-out/
+/storetech-frontend/.angular/
+/storetech-frontend/coverage/
+npm-debug.log
+yarn-error.log
+
+# ------------------------------------------
+# Backend: Spring Boot & Maven
+# ------------------------------------------
+**/target/
+**/build/
+**/bin/
+.mvn/wrapper/maven-wrapper.jar

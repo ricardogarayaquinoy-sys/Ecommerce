@@ -1,0 +1,326 @@
+<!-- Hero principal -->
+<section class="hero-section">
+  <div class="hero-bg-glow"></div>
+  <div class="hero-container container">
+    <div class="hero-info animate-slide-in">
+      <span class="badge hero-badge">
+        <span class="badge-dot"></span>
+        Tecnología, estilo y rendimiento en un solo lugar
+      </span>
+      <h1 class="hero-title">
+        Potencia tu setup con <span class="text-gradient">accesorios</span> que destacan
+      </h1>
+      <p class="hero-subtitle">
+        Encuentra teclados, audífonos, mouse, periféricos y accesorios tecnológicos seleccionados para gaming, estudio y productividad de alta gama.
+      </p>
+      <div class="hero-buttons">
+        <a routerLink="/catalogo" class="btn btn-primary btn-lg">
+          Explorar catálogo
+          <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a routerLink="/catalogo" class="btn btn-secondary btn-lg">Ver ofertas</a>
+      </div>
+    </div>
+    
+    <div class="hero-graphic animate-fade-in">
+      <div class="glow-box"></div>
+      <div class="phone-mockup-wrapper">
+        <img src="assets/hero_smartphone.png" alt="Showcase de la Aplicación Móvil" class="phone-mockup-img" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección de categorías destacadas -->
+<section class="section categories-section">
+  <div class="container">
+    <div class="section-title-wrapper">
+      <span class="section-tag">Categorías</span>
+      <h2 class="section-title">Encuentra tu estilo tecnológico</h2>
+      <p class="section-subtitle">Explora periféricos y accesorios optimizados para cada necesidad.</p>
+    </div>
+    
+    <div class="grid grid-3 categories-grid">
+      <!-- Card Teclados -->
+      <div class="category-card" routerLink="/catalogo" [queryParams]="{categoria: 'Teclados'}">
+        <div class="category-icon-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="2"/><path d="M6 10h.01"/><path d="M10 10h.01"/><path d="M14 10h.01"/><path d="M18 10h.01"/><path d="M6 14h.01"/><path d="M18 14h.01"/><path d="M10 14h4"/></svg>
+        </div>
+        <h3 class="category-title">Teclados</h3>
+        <p class="category-desc">Mecánicos, de membrana y ergonómicos con iluminación RGB.</p>
+        <span class="category-link">
+          Ver productos
+          <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+        </span>
+      </div>
+
+      <!-- Card Mouse -->
+      <div class="category-card" routerLink="/catalogo" [queryParams]="{categoria: 'Mouses'}">
+        <div class="category-icon-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></svg>
+        </div>
+        <h3 class="category-title">Mouse</h3>
+        <p class="category-desc">Gamer e inalámbricos con alta precisión y sensores ópticos.</p>
+        <span class="category-link">
+          Ver productos
+          <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+        </span>
+      </div>
+
+      <!-- Card Audífonos -->
+      <div class="category-card" routerLink="/catalogo" [queryParams]="{categoria: 'Audio'}">
+        <div class="category-icon-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+        </div>
+        <h3 class="category-title">Audífonos</h3>
+        <p class="category-desc">Sonido envolvente, diademas cómodas y micrófonos HD.</p>
+        <span class="category-link">
+          Ver productos
+          <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+        </span>
+      </div>
+
+      <!-- Card Accesorios -->
+      <div class="category-card" routerLink="/catalogo" [queryParams]="{categoria: 'Soportes'}">
+        <div class="category-icon-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="m21 8-9-4-9 4v8l9 4 9-4V8z"/></svg>
+        </div>
+        <h3 class="category-title">Accesorios</h3>
+        <p class="category-desc">Soportes de laptop, cables de alta resistencia y más.</p>
+        <span class="category-link">
+          Ver productos
+          <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+        </span>
+      </div>
+
+      <!-- Card Cómputo -->
+      <div class="category-card" routerLink="/catalogo" [queryParams]="{categoria: 'Otros'}">
+        <div class="category-icon-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+        </div>
+        <h3 class="category-title">Cómputo</h3>
+        <p class="category-desc">Componentes de hardware y periféricos esenciales para tu setup.</p>
+        <span class="category-link">
+          Ver productos
+          <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+        </span>
+      </div>
+
+      <!-- Card Móviles -->
+      <div class="category-card" routerLink="/catalogo" [queryParams]="{categoria: 'Soportes'}">
+        <div class="category-icon-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+        </div>
+        <h3 class="category-title">Móviles</h3>
+        <p class="category-desc">Accesorios para tu smartphone: cargadores rápidos y protectores.</p>
+        <span class="category-link">
+          Ver productos
+          <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección de productos destacados -->
+<section class="section products-section">
+  <div class="container">
+    <div class="section-title-wrapper">
+      <span class="section-tag">Lo más buscado</span>
+      <h2 class="section-title">Productos Destacados</h2>
+      <p class="section-subtitle">Lleva tu setup al siguiente nivel con nuestras recomendaciones.</p>
+    </div>
+    
+    <div class="grid grid-3 products-grid">
+      <div *ngFor="let product of featuredProducts" class="card product-card">
+        <div class="product-image-container">
+          <span class="badge product-badge" [ngClass]="{
+            'badge-popular': product.badge === 'Popular',
+            'badge-new': product.badge === 'Nuevo',
+            'badge-offer': product.badge === 'Oferta'
+          }">{{ product.badge }}</span>
+          
+          <div class="product-photo-wrapper">
+            <img [src]="product.imagenUrl" [alt]="product.nombre" class="product-photo" />
+          </div>
+        </div>
+        
+        <div class="product-body">
+          <span class="product-meta-cat">{{ product.categoriaNombre }}</span>
+          <h3 class="product-title">{{ product.nombre }}</h3>
+          <p class="product-desc">{{ product.descripcion }}</p>
+          
+          <div class="product-rating">
+            <span class="stars">
+              <svg *ngFor="let star of getStarsArray(product.rating)" class="star-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="rating-text">({{ product.rating }}.0)</span>
+          </div>
+          
+          <div class="product-footer">
+            <span class="price-label">S/ {{ product.precio | number:'1.2-2' }}</span>
+            <a routerLink="/catalogo" class="btn btn-primary btn-sm">Ver en Catálogo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Banner promocional -->
+<section class="promo-banner-section">
+  <div class="container">
+    <div class="promo-banner-card">
+      <div class="promo-content">
+        <h2>Arma tu setup ideal con descuentos exclusivos</h2>
+        <p>Ofertas seleccionadas en accesorios, periféricos y tecnología para potenciar tu productividad y rendimiento.</p>
+        <a routerLink="/catalogo" class="btn btn-glow">Ver promociones</a>
+      </div>
+      <div class="promo-visual">
+        <div class="promo-circles">
+          <div class="circle c1"></div>
+          <div class="circle c2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección de beneficios -->
+<section class="section benefits-section">
+  <div class="container">
+    <div class="grid grid-4 benefits-grid">
+      <div *ngFor="let benefit of benefits" class="benefit-card">
+        <div class="benefit-icon-wrapper" [innerHTML]="benefit.svgIcon"></div>
+        <h3 class="benefit-title">{{ benefit.titulo }}</h3>
+        <p class="benefit-desc">{{ benefit.descripcion }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección "Por qué elegir Isoftec Movil" -->
+<section class="section why-choose-section">
+  <div class="container why-choose-container">
+    <div class="why-choose-info">
+      <span class="section-tag">Nuestros Valores</span>
+      <h2 class="section-title">Tecnología confiable para cada estilo de vida</h2>
+      <p class="section-desc">
+        En Isoftec Movil diseñamos experiencias pensadas para jóvenes, estudiantes, gamers, trabajadores y emprendedores. Creemos en la tecnología como herramienta para potenciar el talento humano.
+      </p>
+      
+      <div class="why-choose-list">
+        <div class="why-choose-item">
+          <div class="item-number">01</div>
+          <div class="item-content">
+            <h4>Variedad de accesorios tecnológicos</h4>
+            <p>Desde teclados mecánicos personalizados hasta los adaptadores y soportes más ergonómicos.</p>
+          </div>
+        </div>
+        <div class="why-choose-item">
+          <div class="item-number">02</div>
+          <div class="item-content">
+            <h4>Diseño moderno y fácil navegación</h4>
+            <p>Nuestra interfaz intuitiva te permite encontrar exactamente el hardware que buscas en segundos.</p>
+          </div>
+        </div>
+        <div class="why-choose-item">
+          <div class="item-number">03</div>
+          <div class="item-content">
+            <h4>Compra rápida y segura</h4>
+            <p>Tu información está encriptada y protegida, agilizando el checkout de principio a fin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="why-choose-visual">
+      <!-- High contrast abstract shield graphic -->
+      <svg class="why-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+        <defs>
+          <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#8b5cf6" />
+            <stop offset="100%" stop-color="#06b6d4" />
+          </linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="140" stroke="rgba(255,255,255,0.05)" stroke-width="20" />
+        <path d="M200 80 L290 120 V220 C290 280, 200 320, 200 320 C 200 320, 110 280, 110 220 V120 Z" fill="rgba(13,17,30,0.6)" stroke="url(#shieldGrad)" stroke-width="4" stroke-linejoin="round" />
+        <!-- Key/Check inside shield -->
+        <path d="M165 200 L190 225 L235 170" stroke="#06b6d4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- Sección de opiniones/testimonios -->
+<section class="section testimonials-section">
+  <div class="container">
+    <div class="section-title-wrapper text-center">
+      <span class="section-tag">Testimonios</span>
+      <h2 class="section-title">Comentarios de nuestra comunidad</h2>
+      <p class="section-subtitle">Descubre por qué nos eligen nuestros clientes para actualizar sus setups.</p>
+    </div>
+    
+    <div class="grid grid-3 testimonials-grid">
+      <div *ngFor="let review of testimonials" class="card testimonial-card">
+        <div class="testimonial-header">
+          <div class="avatar-circle">
+            {{ review.perfilInicial }}
+          </div>
+          <div class="user-meta">
+            <h4>{{ review.nombre }}</h4>
+            <span class="verified-badge">Cliente verificado</span>
+          </div>
+        </div>
+        <p class="testimonial-text">
+          “{{ review.comentario }}”
+        </p>
+        <div class="testimonial-stars">
+          <svg *ngFor="let star of getStarsArray(review.rating)" class="star-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA final -->
+<section class="cta-final-section">
+  <div class="cta-glow-bg"></div>
+  <div class="container cta-final-container text-center">
+    <h2>¿Listo para mejorar tu setup?</h2>
+    <p>Explora nuestro catálogo completo de accesorios y periféricos y encuentra el accesorio tecnológico ideal para ti hoy mismo.</p>
+    <a routerLink="/catalogo" class="btn btn-primary btn-lg btn-pulsing">Ir al catálogo</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="main-footer">
+  <div class="container footer-container">
+    <div class="footer-brand">
+      <span class="footer-logo-text">Isotec Movil</span>
+      <p class="footer-desc">El rincón tecnológico definitivo para armar el setup de tus sueños.</p>
+    </div>
+    
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <div class="footer-links-grid">
+        <a routerLink="/catalogo">Catálogo</a>
+        <a routerLink="/login">Login</a>
+        <a routerLink="/register">Registro</a>
+      </div>
+    </div>
+    
+    <div class="footer-social">
+      <h4>Síguenos</h4>
+      <div class="social-icons">
+        <span class="social-icon">FB</span>
+        <span class="social-icon">IG</span>
+        <span class="social-icon">TW</span>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom text-center">
+    <p>© 2026 Isotec Movil. Todos los derechos reservados.</p>
+  </div>
+</footer>
